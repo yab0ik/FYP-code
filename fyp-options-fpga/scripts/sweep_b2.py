@@ -14,6 +14,7 @@ from optfpga.nn.evaluate import evaluate_test
 from optfpga.nn.model import MLP
 from optfpga.nn.train import train_model
 
+#this is a staged change
 CONFIGURATIONS = [
     [16],
     [16, 16],
