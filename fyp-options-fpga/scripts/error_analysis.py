@@ -36,7 +36,7 @@ def _network_predictions(
 
 def create_error_analysis(
     dataset_path: str | Path = "data/black_scholes_dataset.npz",
-    network_run: str | Path = "results/b2_selected_seed_42",
+    network_run: str | Path = "artifacts/b2_final",
     output_dir: str | Path = "docs/figures",
 ) -> list[Path]:
     """Create four test-only plots comparing network and polynomial errors."""
@@ -110,7 +110,7 @@ def create_error_analysis(
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", type=Path, default=Path("data/black_scholes_dataset.npz"))
-    parser.add_argument("--network-run", type=Path, default=Path("results/b2_selected_seed_42"))
+    parser.add_argument("--network-run", type=Path, default=Path("artifacts/b2_final"))
     parser.add_argument("--output-dir", type=Path, default=Path("docs/figures"))
     args = parser.parse_args()
     paths = create_error_analysis(args.dataset, args.network_run, args.output_dir)

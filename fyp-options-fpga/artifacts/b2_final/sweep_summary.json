@@ -1,0 +1,10 @@
+{
+  "epochs": 300,
+  "final_validation_mse": 1.0596427557629795e-07,
+  "final_validation_mae": 0.00024728175903920515,
+  "final_validation_max_abs_error": 0.0017905235290527344,
+  "n_parameters": 8705,
+  "training_seconds": 315.9971671999665,
+  "best_validation_epoch": 298,
+  "best_validation_epoch_is_final": false
+}

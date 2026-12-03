@@ -99,7 +99,7 @@ def _evaluate_inputs(
 def run_stress_test(
     dataset_path: str | Path = "data/black_scholes_dataset.npz",
     config_path: str | Path = "configs/default.yaml",
-    network_run: str | Path = "results/b2_selected_seed_42",
+    network_run: str | Path = "artifacts/b2_final",
     output_path: str | Path = "results/b2_stress/metrics.json",
     seed: int = STRESS_SEED,
     sample_count: int = 1_000_000,
@@ -157,7 +157,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", type=Path, default=Path("data/black_scholes_dataset.npz"))
     parser.add_argument("--config", type=Path, default=Path("configs/default.yaml"))
-    parser.add_argument("--network-run", type=Path, default=Path("results/b2_selected_seed_42"))
+    parser.add_argument("--network-run", type=Path, default=Path("artifacts/b2_final"))
     parser.add_argument("--output", type=Path, default=Path("results/b2_stress/metrics.json"))
     parser.add_argument("--seed", type=int, default=STRESS_SEED)
     parser.add_argument("--samples", type=int, default=1_000_000)
