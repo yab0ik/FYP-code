@@ -11,6 +11,7 @@ htmlcov/
 data/
 !src/optfpga/data/
 !src/optfpga/data/**
+src/optfpga/data/__pycache__/
 results/
 
 .ipynb_checkpoints/
@@ -29,3 +30,6 @@ vivado/*.ip_user_files/
 vivado/*.runs/
 vivado/*.sim/
 vivado/*.srcs/
+
+# Licensed Bloomberg terminal exports: keep local, never push
+bloomberg_data/

@@ -1,0 +1,52 @@
+{
+  "dataset": "C:\\Users\\BewTr\\OneDrive\\Desktop\\FYP code\\fyp-options-fpga\\artifacts\\s4a_widened_4d\\dataset.npz",
+  "bounds": {
+    "S": [
+      50.0,
+      150.0
+    ],
+    "K": [
+      50.0,
+      150.0
+    ],
+    "T": [
+      0.02,
+      2.0
+    ],
+    "r": [
+      0.0,
+      0.1
+    ],
+    "sigma": [
+      0.05,
+      1.0
+    ]
+  },
+  "split_sizes": {
+    "train": 80000,
+    "val": 10000,
+    "test": 10000
+  },
+  "split_seeds": {
+    "train": [
+      0
+    ],
+    "val": [
+      1
+    ],
+    "test": [
+      2
+    ]
+  },
+  "model_seeds": [
+    42,
+    43,
+    44
+  ],
+  "baseline_seed": 44,
+  "baseline_runs": [
+    "C:\\Users\\BewTr\\OneDrive\\Desktop\\FYP code\\fyp-options-fpga\\results\\b2_sweep\\64_64_64_relu_seed_44"
+  ],
+  "stress_seed": 20261204,
+  "stress_samples": 1000000
+}
