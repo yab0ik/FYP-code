@@ -1,0 +1,64 @@
+{
+  "bounds": {
+    "S": [
+      50.0,
+      150.0
+    ],
+    "K": [
+      50.0,
+      150.0
+    ],
+    "T": [
+      0.1,
+      2.0
+    ],
+    "r": [
+      0.0,
+      0.1
+    ],
+    "sigma": [
+      0.05,
+      0.6
+    ]
+  },
+  "seed": 42,
+  "split_seeds": {
+    "train": [
+      0
+    ],
+    "val": [
+      1
+    ],
+    "test": [
+      2
+    ]
+  },
+  "split_sizes": {
+    "train": 80000,
+    "val": 10000,
+    "test": 10000
+  },
+  "columns": {
+    "features": [
+      "S",
+      "K",
+      "T",
+      "r",
+      "sigma"
+    ],
+    "reduced_features": [
+      "moneyness",
+      "T",
+      "r",
+      "sigma"
+    ],
+    "derived": [
+      "moneyness",
+      "call_over_K",
+      "put_over_K"
+    ]
+  },
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.17.1",
+  "generated_at": "2026-11-13T08:56:33.952863+00:00"
+}

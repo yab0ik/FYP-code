@@ -1,1 +1,3 @@
 *.png
+!need in report/
+!need in report/*.png

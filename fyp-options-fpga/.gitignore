@@ -8,7 +8,13 @@ __pycache__/
 .coverage
 htmlcov/
 
-data/
+# Local data stays out of git, except the frozen B2 dataset
+data/*
+!data/.gitkeep
+!data/black_scholes_dataset.npz
+!data/black_scholes_dataset_metadata.json
+!data/black_scholes_dataset_test_split_preview.csv
+!data/black_scholes_training_plots.png
 !src/optfpga/data/
 !src/optfpga/data/**
 src/optfpga/data/__pycache__/

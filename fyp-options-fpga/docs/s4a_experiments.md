@@ -5,12 +5,12 @@ The S4a runner creates a widened 4D Black-Scholes dataset, trains the widened
 Bloomberg comparison metrics:
 
 ```powershell
-python scripts\run_s4a.py --baseline-run results\b2_sweep --bloomberg-csv <path_to_csv>
+python scripts\run_s4a.py --baseline-run artifacts\b2_final --bloomberg-csv bloomberg_data\spx_2078_benchmark.csv
 ```
 
 The frozen baseline directory must contain the seed-44 `[64, 64, 64]` 4D
 checkpoint, training-only normalization, `config.yaml`, and `history.json`. A
-parent directory containing seed-run directories is also accepted. The quote CSV defaults to `data/spx_2078_benchmark.csv` and must contain these
+parent directory containing seed-run directories is also accepted. The quote CSV defaults to `bloomberg_data/spx_2078_benchmark.csv` (licensed, gitignored) and must contain these
 required numeric columns: `S_eff,K,T,r,sigma,bid,ask`, where `S_eff` is
 the parity-derived dividend-adjusted spot, maturity is in years, rates are
 continuously compounded, volatility is decimal, and prices are in raw SPX

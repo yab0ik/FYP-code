@@ -553,13 +553,13 @@ def main() -> None:
     parser.add_argument(
         "--baseline-run",
         type=Path,
-        default=PROJECT_ROOT / "results" / "b2_sweep",
+        default=PROJECT_ROOT / "artifacts" / "b2_final",
         help="Frozen seed-44 [64,64,64] baseline directory or its parent.",
     )
     parser.add_argument(
         "--bloomberg-csv",
         type=Path,
-        default=PROJECT_ROOT / "data" / "spx_2078_benchmark.csv",
+        default=PROJECT_ROOT / "bloomberg_data" / "spx_2078_benchmark.csv",
         help="Canonical OMON CSV with S_eff,K,T,r,sigma,bid,ask columns.",
     )
     parser.add_argument("--stress-samples", type=int, default=1_000_000)
